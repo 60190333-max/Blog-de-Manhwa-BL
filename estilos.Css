@@ -1,0 +1,149 @@
+/* ==========================
+   VARIABLES CSS
+========================== */
+
+:root{
+    --color-principal: #f0c2d7;
+    --color-secundario: #faf7ff;
+    --color-texto: #4a3d5c;
+    --color-menu: #f1e7ff;
+    --color-tarjeta: #ffffff;
+}
+
+/* ==========================
+   ESTILOS GENERALES
+========================== */
+
+body{
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--color-secundario);
+    color: var(--color-texto);
+    line-height: 1.6;
+}
+
+/* ==========================
+   CLASE
+========================== */
+
+.header{
+    background-color: var(--color-principal);
+    text-align: center;
+    padding: 40px;
+}
+
+.header h1{
+    font-family: 'Cinzel', serif;
+    font-size: 60px;
+    margin-bottom: 15px;
+}
+
+.header p{
+    max-width: 800px;
+    margin: auto;
+    font-size: 18px;
+}
+
+/* ==========================
+   FLEXBOX
+========================== */
+
+nav{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    background-color: var(--color-menu);
+    padding: 15px;
+}
+
+nav a{
+    text-decoration: none;
+    color: var(--color-texto);
+    font-weight: bold;
+    font-size: 18px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover{
+    color: white;
+    background-color: #d89bb7;
+    padding: 8px 15px;
+    border-radius: 20px;
+}
+
+/* ==========================
+   ID
+========================== */
+
+#bienvenida{
+    text-align: center;
+    padding: 30px;
+}
+
+#bienvenida h2{
+    font-family: 'Cinzel', serif;
+    font-size: 35px;
+}
+
+/* ==========================
+   MARGIN Y PADDING
+========================== */
+
+main{
+    margin: 20px;
+    padding: 20px;
+}
+
+/* ==========================
+   MANHWAS DESTACADOS
+========================== */
+
+.destacados{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    text-align: center;
+}
+
+.destacados h2{
+    width: 100%;
+    font-family: 'Cinzel', serif;
+    font-size: 35px;
+}
+
+.destacados img{
+    width: 200px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.destacados article{
+    background-color: var(--color-tarjeta);
+    border: 1px solid var(--color-principal);
+    border-radius: 15px;
+    padding: 20px;
+    width: 300px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.destacados article:hover{
+    transform: scale(1.05);
+}
+
+.destacados h3{
+    font-size: 22px;
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+footer{
+    background-color: var(--color-principal);
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
